@@ -33,7 +33,7 @@ classifiers = [ # https://pypi.org/classifiers/
 ]
 
 dependencies = [
-    "attrs>=24.2.0",
+    "attrs>=26.1.0",
     # "frosch",
     # "loguru",
     # "rich",
@@ -42,13 +42,13 @@ dependencies = [
     # "cyclopts",uv
     # "toolz",
     # "tqdm",
-    "coloraide>=4.0",
-    "kajihs-utils[pyplot, numpy]>=0.4.1",
-    "kmedoids>=0.5.3.1",
-    "nested-dict-tools>=0.4.0",
-    "pyyaml>=6.0.2",
-    "rich>=13.9.4",
-    "scikit-learn>=1.5.2",
+    "coloraide>=8.8.1",
+    "kajihs-utils[pyplot, numpy]>=0.10.3",
+    "kmedoids>=0.5.4",
+    "nested-dict-tools>=0.4.1",
+    "pyyaml>=6.0.3",
+    "rich>=15.0.0",
+    "scikit-learn>=1.8.0",
     "yellowbrick>=1.5",
 ]
 
